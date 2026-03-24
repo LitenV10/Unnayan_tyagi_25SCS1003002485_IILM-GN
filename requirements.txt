@@ -1,0 +1,16 @@
+# Core Data Handling
+numpy
+pandas
+matplotlib
+tqdm
+scikit-learn
+
+# NLP & Metrics
+nltk
+rouge-score
+sentencepiece
+
+# Deep Learning Framework
+torch
+transformers
+datasets
