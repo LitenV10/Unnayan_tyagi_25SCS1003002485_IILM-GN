@@ -42,7 +42,7 @@ warnings.filterwarnings("ignore")
 
 """SET DATASET PATHS"""
 
-base_path = "/content/drive/MyDrive/BBC News Summary"
+base_path = "/BBC News Summary"
 
 articles_path = os.path.join(base_path, "News Articles")
 summaries_path = os.path.join(base_path, "Summaries")
